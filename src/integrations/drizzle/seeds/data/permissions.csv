@@ -1,0 +1,150 @@
+id,label,resource,action
+1,View User,user,view
+2,Add User,user,add
+3,Edit User,user,edit
+4,Delete User,user,delete
+5,View Role,role,view
+6,Add Role,role,add
+7,Edit Role,role,edit
+8,Delete Role,role,delete
+9,View Supplier,supplier,view
+10,Add Supplier,supplier,add
+11,Edit Supplier,supplier,edit
+12,Delete Supplier,supplier,delete
+13,View Customer,customer,view
+14,Add Customer,customer,add
+15,Edit Customer,customer,edit
+16,Delete Customer,customer,delete
+17,View Product Brand,product-brand,view
+18,Add Product Brand,product-brand,add
+19,Edit Product Brand,product-brand,edit
+20,Delete Product Brand,product-brand,delete
+21,View Product Warranty,product-warranty,view
+22,Add Product Warranty,product-warranty,add
+23,Edit Product Warranty,product-warranty,edit
+24,Delete Product Warranty,product-warranty,delete
+25,View Product Category,product-category,view
+26,Add Product Category,product-category,add
+27,Edit Product Category,product-category,edit
+28,Delete Product Category,product-category,delete
+29,View Product Sub Category,product-sub-category,view
+30,Add Product Sub Category,product-sub-category,add
+31,Edit Product Sub Category,product-sub-category,edit
+32,Delete Product Sub Category,product-sub-category,delete
+33,View Product Unit,product-unit,view
+34,Add Product Unit,product-unit,add
+35,Edit Product Unit,product-unit,edit
+36,Delete Product Unit,product-unit,delete
+37,View Business Location,business-location,view
+38,Add Business Location,business-location,add
+39,Edit Business Location,business-location,edit
+40,Delete Business Location,business-location,delete
+41,View Product,product,view
+42,Add Product,product,add
+43,Edit Product,product,edit
+44,Delete Product,product,delete
+45,View Product Variant,product-variant,view
+46,Add Product Variant,product-variant,add
+47,Edit Product Variant,product-variant,edit
+48,Delete Product Variant,product-variant,delete
+49,View Selling Price Group,selling-price-group,view
+50,Add Selling Price Group,selling-price-group,add
+51,Edit Selling Price Group,selling-price-group,edit
+52,Delete Selling Price Group,selling-price-group,delete
+53,View Product Selling Price,product-selling-price,view
+54,Add Product Selling Price,product-selling-price,add
+55,Edit Product Selling Price,product-selling-price,edit
+56,Delete Product Selling Price,product-selling-price,delete
+57,View Customer Group,customer-group,view
+58,Add Customer Group,customer-group,add
+59,Edit Customer Group,customer-group,edit
+60,Delete Customer Group,customer-group,delete
+61,Leave Type,leave-type,view
+62,Leave Type,leave-type,add
+63,Leave Type,leave-type,edit
+64,Leave Type,leave-type,delete
+65,Designation,designation,view
+66,Designation,designation,add
+67,Designation,designation,edit
+68,Designation,designation,delete
+69,Department,department,view
+70,Department,department,add
+71,Department,department,edit
+72,Department,department,delete
+73,Holiday,holiday,view
+74,Holiday,holiday,add
+75,Holiday,holiday,edit
+76,Holiday,holiday,delete
+77,Leave,leave,view
+78,Leave,leave,add
+79,Leave,leave,edit
+80,Leave,leave,delete
+81,Allowance Deduction,allowance-deduction,view
+82,Allowance Deduction,allowance-deduction,add
+83,Allowance Deduction,allowance-deduction,edit
+84,Allowance Deduction,allowance-deduction,delete
+85,Force Logout User,user,force-logout
+86,Force Logout All User,user,force-logout-all
+87,Sales Commission Agent,sales-commission-agent,add
+88,Sales Commission Agent,sales-commission-agent,view
+89,Sales Commission Agent,sales-commission-agent,edit
+90,Sales Commission Agent,sales-commission-agent,delete
+91,Business Setting,business-setting,edit
+92,Tax Setting,tax-setting,edit
+93,Product Setting,product-setting,edit
+94,Contact Setting,contact-setting,edit
+95,Sale Setting,sale-setting,edit
+96,POS Setting,pos-setting,edit
+97,Purchase Setting,purchase-setting,edit
+98,Dashboard Setting,dashboard-setting,edit
+99,System Setting,system-setting,edit
+100,Prefix Setting,prefix-setting,edit
+101,Email Setting,email-setting,edit
+102,SMS Setting,sms-setting,edit
+103,Reward Point Setting,reward-point-setting,edit
+104,Module Setting,module-setting,edit
+105,Payment Account Type,payment-account-type,add
+106,Payment Account Type,payment-account-type,view
+107,Payment Account Type,payment-account-type,edit
+108,Payment Account Type,payment-account-type,delete
+109,Payment Account,payment-account,add
+110,Payment Account,payment-account,view
+111,Payment Account,payment-account,edit
+112,Payment Account,payment-account,delete
+113,Barcode Setting,barcode-setting,add
+114,Barcode Setting,barcode-setting,view
+115,Barcode Setting,barcode-setting,edit
+116,Barcode Setting,barcode-setting,delete
+117,Printer Setting,printer-setting,add
+118,Printer Setting,printer-setting,view
+119,Printer Setting,printer-setting,edit
+120,Printer Setting,printer-setting,delete
+121,Table,table,add
+122,Table,table,view
+123,Table,table,edit
+124,Table,table,delete
+125,Invoice Layout,invoice-layout,add
+126,Invoice Layout,invoice-layout,view
+127,Invoice Layout,invoice-layout,edit
+128,Invoice Layout,invoice-layout,delete
+129,Invoice Scheme,invoice-scheme,add
+130,Invoice Scheme,invoice-scheme,view
+131,Invoice Scheme,invoice-scheme,edit
+132,Invoice Scheme,invoice-scheme,delete
+133,Type Of Service,type-of-service,add
+134,Type Of Service,type-of-service,view
+135,Type Of Service,type-of-service,edit
+136,Type Of Service,type-of-service,delete
+137,Modifier Set,modifier-set,add
+138,Modifier Set,modifier-set,view
+139,Modifier Set,modifier-set,edit
+140,Modifier Set,modifier-set,delete
+141,Modifier Set,modifier-set,manage-products
+142,Tax Rate,tax-rate,add
+143,Tax Rate,tax-rate,view
+144,Tax Rate,tax-rate,edit
+145,Tax Rate,tax-rate,delete
+146,Tax Group,tax-group,add
+147,Tax Group,tax-group,view
+148,Tax Group,tax-group,edit
+149,Tax Group,tax-group,delete
